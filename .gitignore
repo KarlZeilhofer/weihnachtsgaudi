@@ -1,0 +1,8 @@
+
+build/
+
+msys-root/
+
+dist/
+
+build-windows/
